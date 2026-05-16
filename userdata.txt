@@ -1,0 +1,11 @@
+alex,1234,Customer
+alexx,1234,Admin
+,,Customer
+mithu,12345,Customer
+mithusha,mithu1234,Customer
+mithus,2002,Admin
+sinthu,1996,Customer
+nitha,2007,Customer
+Mithu,0101,Admin
+Sinthu,2301,Customer
+Abi,2011,Customer
